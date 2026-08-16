@@ -1,0 +1,9 @@
+{
+  "name": "Hassan ALBALUSHI | Golden Angles",
+  "short_name": "Hassan GA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#061827",
+  "theme_color": "#071a2b",
+  "icons": [{"src":"assets/logo.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
+}
